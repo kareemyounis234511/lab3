@@ -1,1 +1,2 @@
 Resolved: Both branches were updated.
+Detached HEAD change
